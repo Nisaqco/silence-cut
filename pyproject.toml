@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "silence-cut"
+version = "0.1.0"
+description = "Remove pauses from talking-head videos, including noisy phone recordings made in cars"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["ffmpeg", "video", "silence", "jump-cut", "talking-head", "arabic"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Video",
+  "Environment :: Console",
+]
+
+[project.scripts]
+silence-cut = "silence_cut.cli:main"
+
+[tool.setuptools]
+packages = ["silence_cut"]
